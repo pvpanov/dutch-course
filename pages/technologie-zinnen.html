@@ -1,0 +1,153 @@
+<title>Dutch: technologie (session 2026-12-12)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root {
+  --bg: #f5f7f8; --surface: #ffffff; --fg: #1b2328; --muted: #5a6872; --line: #d8dfe3;
+  --accent: #0f6e78; --accent-soft: #e2f1f2;
+  --body: system-ui, sans-serif; --mono: Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12181b; --surface: #1a2226; --fg: #e3e9ec; --muted: #9aa8b0; --line: #2c373d;
+  --accent: #5cc2cc; --accent-soft: #173438; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12181b; --surface: #1a2226; --fg: #e3e9ec; --muted: #9aa8b0; --line: #2c373d;
+  --accent: #5cc2cc; --accent-soft: #173438; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 16px/1.6 var(--body); }
+.wrap { max-width: 68rem; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 28px; }
+h1, h2 { margin: 0; line-height: 1.25; text-wrap: balance; }
+p, ol, ul { margin: 0; }
+.eyebrow { font: 500 0.75rem/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+section { display: flex; flex-direction: column; gap: 14px; }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.q { border-left: 3px solid var(--accent); }
+.q .kind { font: 500 0.72rem/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+.eg { background: var(--accent-soft); border-radius: 6px; padding: 8px 12px; }
+.part { display: flex; flex-direction: column; gap: 8px; border-top: 1px dashed var(--line); padding-top: 10px; }
+textarea { width: 100%; box-sizing: border-box; min-height: 5.5rem; resize: vertical; font: 15px/1.5 var(--body); color: var(--fg);
+  background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 10px; }
+textarea:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+button { font: 600 0.95rem var(--body); color: var(--bg); background: var(--accent); border: 0; border-radius: 6px; padding: 10px 16px; cursor: pointer; }
+button:disabled { opacity: 0.55; cursor: default; }
+.status { color: var(--muted); font-size: 0.9rem; }
+/* Explanation blocks are study notes: figure, displayed formulas, steps, lists. */
+ul, ol { padding-left: 1.3rem; display: flex; flex-direction: column; gap: 4px; }
+ol.steps > li::marker { font-weight: 600; color: var(--accent); }
+figure { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+figure svg, figure img, figure canvas { display: block; max-width: 100%; height: auto; color: var(--fg); }
+figure svg text { font-family: var(--body); }
+figure .hl { fill: var(--accent); stroke: var(--accent); }  /* the one mark the caption points at */
+figcaption { color: var(--muted); font-size: 0.9rem; line-height: 1.45; }
+.tablewrap { overflow-x: auto; }
+table.cmp { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+table.cmp th, table.cmp td { border-top: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; margin: 4px 0 !important; }
+/* wide column: the column uses the window; on a wide window the column and the
+   comment rail to its right are centred together, so notes still fit beside the text */
+@media (min-width: 1100px) {
+  .wrap { max-width: min(68rem, calc(100vw - 400px));
+    margin-left: max(0px, calc((100vw - min(68rem, 100vw - 400px) - 384px) / 2)); margin-right: auto; }
+}
+figure svg, figure img, figure canvas { max-width: min(100%, 46rem); }
+.point { margin: 0; font-size: 0.86rem; color: var(--muted); }
+</style>
+<div class="wrap">
+  <header style="display:flex;flex-direction:column;gap:8px">
+    <span class="eyebrow">Dutch · Thema technologie</span>
+    <h1>Technologie: zinnen voor het gesprek</h1>
+    <p>Sentence patterns and two short opinions on the theme technology. Write each answer in its box and press <strong>Submit to tutor</strong> under it; the verdict appears under the box. <strong>Hint</strong> under a box gives a prepared hint at once (the button shows how many the card has); an answer after a hint counts as not yet known.</p>
+  </header>
+  <section>
+    <span class="eyebrow">Opwarmen</span>
+    <div class="box q">
+      <span class="kind">t07b · Zin</span>
+      <p>Maak één zin met 'omdat': 'Ik zet mijn meldingen uit. Ze leiden me af.'</p>
+      <textarea data-q="t07b" data-hints="2" data-no-point aria-label="Answer to t07b" placeholder="" style="min-height:3rem"></textarea>
+    </div>
+  </section>
+  <section>
+    <span class="eyebrow">Zinnen: let op de plaats van het werkwoord</span>
+    <div class="box q">
+      <span class="kind">t08 · Zin</span>
+      <p>Maak de tweede zin af, begin met 'Daarom': 'Mijn oude telefoon werkt nog goed. (Ik koop geen nieuwe.)'</p>
+      <textarea data-q="t08" data-hints="2" data-no-point aria-label="Answer to t08" placeholder="" style="min-height:3rem"></textarea>
+    </div>
+    <div class="box q">
+      <span class="kind">t09 · Zin</span>
+      <p>Maak één zin, begin met 'Hoewel': 'AI maakt soms fouten. Veel mensen vertrouwen het.'</p>
+      <textarea data-q="t09" data-hints="2" data-no-point aria-label="Answer to t09" placeholder="" style="min-height:3rem"></textarea>
+    </div>
+    <div class="box q">
+      <span class="kind">t10 · Zin</span>
+      <p>Maak één zin met 'waardoor': 'Er was een storing. Niemand kon met zijn pinpas betalen.'</p>
+      <textarea data-q="t10" data-hints="2" data-no-point aria-label="Answer to t10" placeholder="" style="min-height:3rem"></textarea>
+    </div>
+    <div class="box q">
+      <span class="kind">t11 · Zin</span>
+      <p>Antwoord met 'ja' en gebruik 'er'. Herhaal 'over de storing' niet: 'Heb je met je collega's over de storing gepraat?'</p>
+      <textarea data-q="t11" data-hints="2" data-no-point aria-label="Answer to t11" placeholder="" style="min-height:3rem"></textarea>
+    </div>
+    <div class="box q">
+      <span class="kind">t12 · Zin</span>
+      <p>Antwoord met 'nee', 'er' en 'nog niet': 'Ben je al gewend aan de nieuwe software?'</p>
+      <textarea data-q="t12" data-hints="2" data-no-point aria-label="Answer to t12" placeholder="" style="min-height:3rem"></textarea>
+    </div>
+    <div class="box q">
+      <span class="kind">t13 · Zin</span>
+      <p>Maak de zin passief, begin met 'Deze app': 'Een Nederlands bedrijf ontwikkelt deze app.'</p>
+      <textarea data-q="t13" data-hints="2" data-no-point aria-label="Answer to t13" placeholder="" style="min-height:3rem"></textarea>
+    </div>
+    <div class="box q">
+      <span class="kind">t14 · Zin</span>
+      <p>Maak de zin passief, begin met 'Er': 'Men investeert veel geld in AI.'</p>
+      <textarea data-q="t14" data-hints="2" data-no-point aria-label="Answer to t14" placeholder="" style="min-height:3rem"></textarea>
+    </div>
+    <div class="box q">
+      <span class="kind">t15 · Zin</span>
+      <p>Zet in de voltooide tijd en begin met 'Gisteren': 'Mijn computer loopt drie keer vast.'</p>
+      <textarea data-q="t15" data-hints="2" data-no-point aria-label="Answer to t15" placeholder="" style="min-height:3rem"></textarea>
+    </div>
+    <div class="box q">
+      <span class="kind">t16 · Zin</span>
+      <p>Maak de zin af met het werkwoord 'opslaan' (drie woorden): 'Ben je vergeten het bestand ___ ___ ___?'</p>
+      <textarea data-q="t16" data-hints="2" data-no-point aria-label="Answer to t16" placeholder="" style="min-height:3rem"></textarea>
+    </div>
+  </section>
+  <section>
+    <span class="eyebrow">Kies: typ A of B</span>
+    <div class="box q">
+      <span class="kind">t17 · Keuze</span>
+      <p>Welke zin is goed?</p>
+      <ol type="A"><li>Hoe meer ik gebruik mijn telefoon, hoe slechter slaap ik.</li><li>Hoe meer ik mijn telefoon gebruik, hoe slechter ik slaap.</li></ol>
+      <textarea data-q="t17" data-no-hint data-no-point aria-label="Answer to t17" placeholder="A of B" style="min-height:3rem"></textarea>
+    </div>
+    <div class="box q">
+      <span class="kind">t18 · Keuze</span>
+      <p>Welke zin is goed?</p>
+      <ol type="A"><li>Volgens mij is AI vooral een hulpmiddel.</li><li>Volgens mij AI is vooral een hulpmiddel.</li></ol>
+      <textarea data-q="t18" data-no-hint data-no-point aria-label="Answer to t18" placeholder="A of B" style="min-height:3rem"></textarea>
+    </div>
+    <div class="box q">
+      <span class="kind">t19 · Keuze</span>
+      <p>Welke zin is goed?</p>
+      <ol type="A"><li>Mijn gegevens wordt door de app opgeslagen.</li><li>Mijn gegevens worden door de app opgeslagen.</li></ol>
+      <textarea data-q="t19" data-no-hint data-no-point aria-label="Answer to t19" placeholder="A of B" style="min-height:3rem"></textarea>
+    </div>
+  </section>
+  <section>
+    <span class="eyebrow">Voor het gesprek: schrijf wat je straks wilt zeggen</span>
+    <div class="box q">
+      <span class="kind">t20 · Schrijven</span>
+      <p>Gebruik je AI op je werk of thuis? Schrijf drie zinnen: je mening, een reden met 'omdat', en één nadeel met 'hoewel' of 'aan de andere kant'.</p>
+      <textarea data-q="t20" data-hints="2" data-no-point aria-label="Answer to t20" placeholder="" style="min-height:6rem"></textarea>
+    </div>
+    <div class="box q">
+      <span class="kind">t21 · Schrijven</span>
+      <p>Wat is volgens jou de belangrijkste uitvinding van de laatste vijftig jaar, en waarom? Twee zinnen, begin met 'Volgens mij'.</p>
+      <textarea data-q="t21" data-hints="2" data-no-point aria-label="Answer to t21" placeholder="" style="min-height:5rem"></textarea>
+    </div>
+  </section>
+</div>
+<script src="submit-to-tutor.js" data-drafts="dutch-technologie-2026-12-12"></script>

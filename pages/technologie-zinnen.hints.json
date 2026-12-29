@@ -1,0 +1,50 @@
+{
+ "t07b": [
+  "Which of the two sentences is the reason? *omdat* goes in front of that one.",
+  "After *omdat* the finite verb goes to the end of that part. Rewrite the whole sentence."
+ ],
+ "t08": [
+  "*Daarom* takes the first place. What has to come second?",
+  "Verb, then subject: *Daarom … ik …* Rewrite the whole sentence."
+ ],
+ "t09": [
+  "The *hoewel* part: where does its verb (*maakt*) go?",
+  "The whole *hoewel* part counts as place one of the main sentence, so the main sentence starts with its verb. Rewrite the whole sentence."
+ ],
+ "t10": [
+  "*waardoor* behaves like *omdat*: where do the verbs of that part go?",
+  "Both verbs stand at the end of the *waardoor* part: *… betalen* and *kon* together. Rewrite the whole sentence."
+ ],
+ "t11": [
+  "*over de storing* becomes two short words that split: *er* and *over*. Where does each go?",
+  "*er* comes right after *ik heb*; *over* stands just before *gepraat*. Rewrite the whole sentence."
+ ],
+ "t12": [
+  "*aan de nieuwe software* becomes *er … aan*. Where does *nog niet* go?",
+  "The order is *er* + *nog niet* + *aan* + *gewend*. Rewrite the whole sentence."
+ ],
+ "t13": [
+  "Present passive: a form of *worden* + the voltooid deelwoord.",
+  "The doer comes after *door*; the voltooid deelwoord of *ontwikkelen* gets no *ge-* and stands last. Rewrite the whole sentence."
+ ],
+ "t14": [
+  "*Er wordt* … and the voltooid deelwoord at the end.",
+  "The voltooid deelwoord of *investeren*: *ge-* + stem + *d*. Rewrite the whole sentence."
+ ],
+ "t15": [
+  "Which helper verb does *vastlopen* take (it is a change of state), and what comes right after *Gisteren*?",
+  "*Gisteren is* …; in the voltooid deelwoord *ge* goes between *vast* and the verb. Rewrite the whole sentence."
+ ],
+ "t16": [
+  "After *vergeten* comes *te* + infinitive. Where does *te* go in a separable verb?",
+  "*te* stands between the two parts of *opslaan*."
+ ],
+ "t20": [
+  "Three starters: *Volgens mij …* / *…, omdat …* / *Aan de andere kant …*. Mind the verb after *Volgens mij* and after *omdat*.",
+  "Words you can use: *het hulpmiddel*, *tijd besparen*, *betrouwbaar*, *afhankelijk van*, *de privacy*."
+ ],
+ "t21": [
+  "Start: *Volgens mij is … de belangrijkste uitvinding van de laatste vijftig jaar.* Then a reason with *omdat* or *want*.",
+  "After *omdat* the verb goes last; after *want* it stays second."
+ ]
+}
